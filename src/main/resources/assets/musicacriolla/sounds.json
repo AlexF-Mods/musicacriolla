@@ -1,0 +1,34 @@
+{
+  "music_disc.cumbia": {
+    "sounds": [
+      {
+        "name": "musicacriolla:music_disc/cumbia",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.vallenato": {
+    "sounds": [
+      {
+        "name": "musicacriolla:music_disc/vallenato",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.salsa": {
+    "sounds": [
+      {
+        "name": "musicacriolla:music_disc/salsa",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.rap_local": {
+    "sounds": [
+      {
+        "name": "musicacriolla:music_disc/rap_local",
+        "stream": true
+      }
+    ]
+  }
+}

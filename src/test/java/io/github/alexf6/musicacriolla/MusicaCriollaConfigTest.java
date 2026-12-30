@@ -1,0 +1,49 @@
+package io.github.alexf6.musicacriolla;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.io.TempDir;
+
+class MusicaCriollaConfigTest {
+
+    @TempDir
+    Path dir;
+
+    private MusicaCriollaConfig load() {
+        return MusicaCriollaConfig.loadOrCreate(dir.resolve("musicacriolla.json"), dir.resolve("puebloyparamo.json"));
+    }
+
+    @Test
+    void createsTheFileWithDefaults() {
+        assertEquals(MusicaCriollaConfig.defaults(), load());
+        assertTrue(Files.exists(dir.resolve("musicacriolla.json")));
+    }
+
+    @Test
+    void takesTheValuesFromTheOldModOnlyUntilItHasItsOwn() throws IOException {
+        Files.writeString(dir.resolve("puebloyparamo.json"), "{\"enablePicoPartyBuff\": false, \"picoAudioRangeBlocks\": 32}");
+        assertEquals(new MusicaCriollaConfig(false, 32), load());
+        Files.writeString(dir.resolve("puebloyparamo.json"), "{}");
+        assertEquals(new MusicaCriollaConfig(false, 32), load());
+    }
+
+    @Test
+    void brokenFileIsBackedUpAndRegenerated() throws IOException {
+        Path file = dir.resolve("musicacriolla.json");
+        Files.writeString(file, "{no es json");
+        assertEquals(MusicaCriollaConfig.defaults(), load());
+        assertEquals("{no es json", Files.readString(dir.resolve("musicacriolla.json.bak")));
+        assertEquals(MusicaCriollaConfig.defaults(), load());
+    }
+
+    @Test
+    void outOfRangeValuesAreClamped() {
+        assertEquals(96, new MusicaCriollaConfig(true, 250).picoAudioRangeBlocks());
+        assertEquals(16, new MusicaCriollaConfig(true, -2).picoAudioRangeBlocks());
+    }
+}

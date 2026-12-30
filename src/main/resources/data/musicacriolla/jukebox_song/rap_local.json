@@ -1,0 +1,8 @@
+{
+  "comparator_output": 15,
+  "description": {
+    "translate": "jukebox_song.musicacriolla.rap_local"
+  },
+  "length_in_seconds": 24.0,
+  "sound_event": "musicacriolla:music_disc.rap_local"
+}

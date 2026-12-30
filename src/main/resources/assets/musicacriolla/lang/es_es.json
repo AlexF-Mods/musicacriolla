@@ -1,0 +1,12 @@
+{
+  "itemGroup.musicacriolla.musicacriolla": "Música Criolla",
+  "block.musicacriolla.pico": "Picó costeño",
+  "item.musicacriolla.disco_cumbia": "Disco de música",
+  "item.musicacriolla.disco_vallenato": "Disco de música",
+  "item.musicacriolla.disco_salsa": "Disco de música",
+  "item.musicacriolla.disco_rap_local": "Disco de música",
+  "jukebox_song.musicacriolla.cumbia": "Cumbia del Río (Picó)",
+  "jukebox_song.musicacriolla.vallenato": "Vallenato de la Sierra (Picó)",
+  "jukebox_song.musicacriolla.salsa": "Salsa del Barrio (Picó)",
+  "jukebox_song.musicacriolla.rap_local": "Rap de la Loma (Picó)"
+}
