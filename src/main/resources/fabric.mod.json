@@ -23,6 +23,12 @@
 			"io.github.alexf6.musicacriolla.client.MusicaCriollaClient"
 		]
 	},
+	"mixins": [
+		{
+			"config": "musicacriolla.mixins.json",
+			"environment": "client"
+		}
+	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
 		"minecraft": "~26.3",

@@ -4,6 +4,7 @@ import io.github.alexf6.musicacriolla.MusicaCriollaMod;
 import io.github.alexf6.musicacriolla.block.ModBlocks;
 import io.github.alexf6.musicacriolla.block.PicoBlock;
 import io.github.alexf6.musicacriolla.logic.AudioSeek;
+import io.github.alexf6.musicacriolla.logic.SongTempo;
 import java.io.IOException;
 import java.util.concurrent.CompletableFuture;
 import javax.sound.sampled.AudioFormat;
@@ -30,11 +31,16 @@ public class PicoSoundInstance extends AbstractTickableSoundInstance {
 
     private final BlockPos picoPos;
     private final int elapsedTicks;
+    private final SongTempo tempo;
+    /** Momento del mundo en que empezó la canción, en ticks. */
+    private final long startedAt;
 
-    public PicoSoundInstance(BlockPos picoPos, SoundEvent soundEvent, float volume, int elapsedTicks) {
+    public PicoSoundInstance(BlockPos picoPos, SoundEvent soundEvent, float volume, int elapsedTicks, long gameTime) {
         super(soundEvent, SoundSource.RECORDS, SoundInstance.createUnseededRandom());
         this.picoPos = picoPos.immutable();
         this.elapsedTicks = elapsedTicks;
+        this.tempo = SongTempo.of(soundEvent.location().toString());
+        this.startedAt = gameTime - elapsedTicks;
         this.looping = false;
         this.delay = 0;
         this.volume = volume;
@@ -42,6 +48,11 @@ public class PicoSoundInstance extends AbstractTickableSoundInstance {
         this.x = picoPos.getX() + 0.5;
         this.y = picoPos.getY() + 0.5;
         this.z = picoPos.getZ() + 0.5;
+    }
+
+    /** Pulsos que lleva la canción en {@code gameTime}, en ticks con fracción. */
+    public double beatsAt(double gameTime) {
+        return tempo.beatsAt(gameTime - startedAt);
     }
 
     public void stopNow() {

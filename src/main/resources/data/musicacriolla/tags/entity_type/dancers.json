@@ -1,0 +1,34 @@
+{
+  "values": [
+    "minecraft:villager",
+    "minecraft:wandering_trader",
+    {
+      "id": "comerciocriollo:tendero",
+      "required": false
+    },
+    {
+      "id": "comerciocriollo:vendedor_ambulante",
+      "required": false
+    },
+    {
+      "id": "comerciocriollo:mecanico",
+      "required": false
+    },
+    {
+      "id": "comerciocriollo:panadera",
+      "required": false
+    },
+    {
+      "id": "comerciocriollo:pescador",
+      "required": false
+    },
+    {
+      "id": "comerciocriollo:artesana",
+      "required": false
+    },
+    {
+      "id": "comerciocriollo:viajero",
+      "required": false
+    }
+  ]
+}

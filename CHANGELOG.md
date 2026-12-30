@@ -3,6 +3,7 @@
 ## [1.0.0] - Sin publicar
 
 ### Añadido
+- Los aldeanos y comerciantes bailan al ritmo del picó.
 - Discos de porro, champeta y mapalé.
 - Cinco instrumentos que se tocan: acordeón, gaita, caja vallenata, guacharaca y maracas.
 - Siete logros.

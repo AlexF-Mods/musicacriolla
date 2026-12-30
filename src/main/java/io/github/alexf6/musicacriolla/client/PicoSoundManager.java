@@ -35,7 +35,8 @@ public final class PicoSoundManager {
                 return;
             }
             float volume = Math.max(1.0F, payload.range() / 16.0F);
-            PicoSoundInstance instance = new PicoSoundInstance(payload.pos(), sound, volume, payload.elapsedTicks());
+            PicoSoundInstance instance = new PicoSoundInstance(payload.pos(), sound, volume, payload.elapsedTicks(),
+                    context.player().level().getGameTime());
             ACTIVE.put(payload.pos().immutable(), instance);
             Minecraft.getInstance().getSoundManager().play(instance);
         });
@@ -51,15 +52,29 @@ public final class PicoSoundManager {
 
     /** Si hay un picó sonando a {@code range} bloques o menos. O(picós sonando). */
     public static boolean isMusicNear(Level level, BlockPos pos, double range) {
-        for (BlockPos pico : ACTIVE.keySet()) {
-            if (pico.closerThan(pos, range)) {
-                BlockState state = level.getBlockState(pico);
+        return musicNear(level, pos, range) != null;
+    }
+
+    public static boolean isAnyActive() {
+        return !ACTIVE.isEmpty();
+    }
+
+    /** Pulsos que lleva la canción que suena a {@code range} bloques o menos, o {@code null}. O(picós sonando). */
+    public static Double beatsNear(Level level, BlockPos pos, double range, float partialTick) {
+        PicoSoundInstance music = musicNear(level, pos, range);
+        return music == null ? null : music.beatsAt(level.getGameTime() + (double) partialTick);
+    }
+
+    private static PicoSoundInstance musicNear(Level level, BlockPos pos, double range) {
+        for (Map.Entry<BlockPos, PicoSoundInstance> music : ACTIVE.entrySet()) {
+            if (music.getKey().closerThan(pos, range)) {
+                BlockState state = level.getBlockState(music.getKey());
                 if (state.is(ModBlocks.PICO) && state.getValue(PicoBlock.PLAYING)) {
-                    return true;
+                    return music.getValue();
                 }
             }
         }
-        return false;
+        return null;
     }
 
     public static void stopAll() {

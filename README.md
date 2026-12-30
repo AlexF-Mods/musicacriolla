@@ -3,6 +3,7 @@
 Fabric, Minecraft 26.3, Java 25. El picó costeño, discos de música de la costa e instrumentos que se tocan. Hay que tenerlo en cliente y servidor.
 
 - **Picó (`pico`)**: reproduce a largo alcance los discos del mod y los de vanilla. Clic derecho con un disco para ponerlo y otra vez para sacarlo. Mientras suena da Suerte a los jugadores cercanos. Quien llega con la canción empezada la oye por donde va.
+- **Baile**: los aldeanos y los comerciantes de `comerciocriollo` que estén quietos a 12 bloques o menos de un picó sonando bailan al ritmo de la canción. Un datapack puede añadir más en la etiqueta de entidades `musicacriolla:dancers`.
 - **Bafles y luces**: amplían el picó. Todo lo que lo toque, directamente o a través de otra pieza y en cualquier forma, se enciende con él.
   - **Bafle de bajos (`bafle_bajos`)**: suma 4 bloques de alcance. Cuatro en cuadrado, mirando al mismo lado, se unen en un parlante gigante.
   - **Bafle de medios (`bafle_medios`)**: suma 3 bloques de alcance.
@@ -76,6 +77,7 @@ La tarima completa lleva además el picó, 40 bafles de bajos, 17 de medios y 6 
 | `picoMaxRangeBlocks` | `128` | 16–192 | Alcance máximo con bafles, en bloques. Tampoco pasa de las distancias de visión y simulación del servidor |
 | `picoMaxModules` | `64` | 0–256 | Cuántos bafles y luces puede tener un picó. La tarima completa usa 63 |
 | `enableStageBlueprint` | `true` | | Permite usar el plano de tarima |
+| `enableDancing` | `true` | | Ver bailar a los aldeanos. Cada jugador lo decide en su propio juego |
 
 ## Viene de `puebloyparamo`
 
