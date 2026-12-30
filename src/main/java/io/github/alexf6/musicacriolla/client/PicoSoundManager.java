@@ -32,7 +32,7 @@ public final class PicoSoundManager {
                 return;
             }
             float volume = Math.max(1.0F, MusicaCriollaConfig.get().picoAudioRangeBlocks() / 16.0F);
-            PicoSoundInstance instance = new PicoSoundInstance(payload.pos(), sound, volume);
+            PicoSoundInstance instance = new PicoSoundInstance(payload.pos(), sound, volume, payload.elapsedTicks());
             ACTIVE.put(payload.pos().immutable(), instance);
             Minecraft.getInstance().getSoundManager().play(instance);
         });

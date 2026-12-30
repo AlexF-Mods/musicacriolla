@@ -2,7 +2,7 @@
 
 Fabric, Minecraft 26.3, Java 25. El picó costeño, discos de música de la costa e instrumentos que se tocan. Hay que tenerlo en cliente y servidor.
 
-- **Picó (`pico`)**: reproduce a largo alcance los discos del mod y los de vanilla. Clic derecho con un disco para ponerlo y otra vez para sacarlo. Mientras suena da Suerte a los jugadores cercanos.
+- **Picó (`pico`)**: reproduce a largo alcance los discos del mod y los de vanilla. Clic derecho con un disco para ponerlo y otra vez para sacarlo. Mientras suena da Suerte a los jugadores cercanos. Quien llega con la canción empezada la oye por donde va.
 - **Discos**: cumbia, vallenato, porro, champeta, mapalé, salsa y rap con acordeón. Siete canciones originales de unos 2 minutos. También sirven en el tocadiscos.
 - **Instrumentos**: `acordeon`, `gaita`, `caja_vallenata`, `guacharaca` y `maracas`. Clic derecho toca una nota; si se mantiene, se repite.
   - **Acordeón y gaita**: 15 notas, dos octavas de Do mayor. Mira arriba para las agudas y abajo para las graves. Las canciones de los discos están en el mismo tono, así que se puede tocar encima sin desafinar.

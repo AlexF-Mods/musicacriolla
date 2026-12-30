@@ -10,6 +10,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.ContainerHelper;
@@ -27,7 +28,10 @@ import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.storage.ValueOutput;
 import net.minecraft.world.phys.AABB;
 
+import java.util.Collections;
+import java.util.IdentityHashMap;
 import java.util.Optional;
+import java.util.Set;
 
 /**
  * Entidad de bloque del Picó: guarda el disco insertado, controla duración de reproducción,
@@ -37,10 +41,15 @@ public class PicoBlockEntity extends BlockEntity {
 
     private static final Identifier STOP_SENTINEL = Identifier.withDefaultNamespace("empty");
 
+    /** Cada cuántos ticks se busca a quien haya llegado con la canción empezada. */
+    private static final int LISTENER_CHECK_TICKS = 20;
+
     private final NonNullList<ItemStack> recordSlot = NonNullList.withSize(1, ItemStack.EMPTY);
     private int ticksPlayed;
     private int songLengthTicks;
     private int partyCooldown;
+    /** Jugadores a los que ya se les envió la canción. Por identidad: quien reaparece es otro y hay que enviársela. */
+    private final Set<ServerPlayer> listeners = Collections.newSetFromMap(new IdentityHashMap<>());
 
     public PicoBlockEntity(BlockPos pos, BlockState state) {
         super(ModBlockEntities.PICO, pos, state);
@@ -61,9 +70,8 @@ public class PicoBlockEntity extends BlockEntity {
 
         level.setBlock(worldPosition, getBlockState().setValue(PicoBlock.PLAYING, true), Block.UPDATE_ALL);
         level.playSound(null, worldPosition, SoundEvents.UI_BUTTON_CLICK.value(), SoundSource.BLOCKS, 0.7F, 1.2F);
-
-        Identifier soundId = song.map(PicoBlockEntity::extractSoundId).orElse(STOP_SENTINEL);
-        ModNetworking.sendPicoSound(level, worldPosition, soundId, true);
+        // La canción se envía en serverTick, cuando los clientes ya saben que el picó está encendido.
+        listeners.clear();
     }
 
     public void ejectRecord(ServerLevel level, Player player) {
@@ -79,7 +87,8 @@ public class PicoBlockEntity extends BlockEntity {
             }
         }
         level.setBlock(worldPosition, getBlockState().setValue(PicoBlock.PLAYING, false), Block.UPDATE_ALL);
-        ModNetworking.sendPicoSound(level, worldPosition, STOP_SENTINEL, false);
+        listeners.clear();
+        ModNetworking.stopPicoSound(this, STOP_SENTINEL);
     }
 
     public void stopAndDrop(ServerLevel level) {
@@ -88,12 +97,17 @@ public class PicoBlockEntity extends BlockEntity {
             Containers.dropItemStack(level, worldPosition.getX() + 0.5, worldPosition.getY() + 0.5, worldPosition.getZ() + 0.5, disc.copy());
             recordSlot.set(0, ItemStack.EMPTY);
         }
-        ModNetworking.sendPicoSound(level, worldPosition, STOP_SENTINEL, false);
+        listeners.clear();
+        ModNetworking.stopPicoSound(this, STOP_SENTINEL);
     }
 
     public static void serverTick(Level level, BlockPos pos, BlockState state, PicoBlockEntity pico) {
         if (!(level instanceof ServerLevel serverLevel) || !pico.hasRecord()) {
             return;
+        }
+        if (state.getValue(PicoBlock.PLAYING) && pico.ticksPlayed % LISTENER_CHECK_TICKS == 0) {
+            resolveSong(pico.recordSlot.get(0)).ifPresent(song -> ModNetworking.startPicoSound(
+                    pico, extractSoundId(song), pico.ticksPlayed, pico.listeners));
         }
         if (pico.songLengthTicks > 0 && pico.ticksPlayed < pico.songLengthTicks) {
             pico.ticksPlayed++;
