@@ -1,5 +1,12 @@
 {
   "values": [
-    "musicacriolla:luces_pico"
+    "musicacriolla:luces_pico",
+    "musicacriolla:cercha",
+    "musicacriolla:arco_cercha",
+    "musicacriolla:lona_tarima",
+    "musicacriolla:cabeza_movil",
+    "musicacriolla:pantalla_led",
+    "musicacriolla:pendon",
+    "musicacriolla:consola_dj"
   ]
 }

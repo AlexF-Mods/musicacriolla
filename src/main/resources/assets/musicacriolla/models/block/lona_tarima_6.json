@@ -1,0 +1,88 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "c": "musicacriolla:block/lona",
+    "particle": "musicacriolla:block/lona"
+  },
+  "elements": [
+    {
+      "from": [
+        -1.0004,
+        11.8783,
+        0
+      ],
+      "to": [
+        17.0004,
+        12.8783,
+        16
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          12.8783,
+          8
+        ],
+        "axis": "z",
+        "angle": 22.3598,
+        "rescale": false
+      },
+      "light_emission": 6,
+      "faces": {
+        "north": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            16,
+            1
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            16,
+            1
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            16,
+            1
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            16,
+            1
+          ]
+        },
+        "up": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

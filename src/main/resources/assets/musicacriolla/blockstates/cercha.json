@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "musicacriolla:block/cercha"
+    },
+    "axis=z": {
+      "model": "musicacriolla:block/cercha",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "musicacriolla:block/cercha",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

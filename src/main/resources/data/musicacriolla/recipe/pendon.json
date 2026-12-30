@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "NWN",
+    "SWM",
+    "NWN"
+  ],
+  "key": {
+    "W": "#minecraft:wool",
+    "N": "minecraft:iron_nugget",
+    "S": "minecraft:glowstone_dust",
+    "M": "minecraft:magenta_dye"
+  },
+  "result": {
+    "id": "musicacriolla:pendon",
+    "count": 8
+  }
+}

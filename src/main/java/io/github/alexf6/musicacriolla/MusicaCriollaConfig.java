@@ -20,7 +20,8 @@ public record MusicaCriollaConfig(
         boolean enablePicoPartyBuff,
         int picoAudioRangeBlocks,
         int picoMaxRangeBlocks,
-        int picoMaxModules
+        int picoMaxModules,
+        boolean enableStageBlueprint
 ) {
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
     private static final String FILE_NAME = "musicacriolla.json";
@@ -33,7 +34,7 @@ public record MusicaCriollaConfig(
     }
 
     public static MusicaCriollaConfig defaults() {
-        return new MusicaCriollaConfig(true, 48, 128, 64);
+        return new MusicaCriollaConfig(true, 48, 128, 64, true);
     }
 
     public static MusicaCriollaConfig get() {
@@ -102,13 +103,15 @@ public record MusicaCriollaConfig(
         Integer picoAudioRangeBlocks;
         Integer picoMaxRangeBlocks;
         Integer picoMaxModules;
+        Boolean enableStageBlueprint;
 
         MusicaCriollaConfig over(MusicaCriollaConfig base) {
             return new MusicaCriollaConfig(
                     enablePicoPartyBuff != null ? enablePicoPartyBuff : base.enablePicoPartyBuff,
                     picoAudioRangeBlocks != null ? picoAudioRangeBlocks : base.picoAudioRangeBlocks,
                     picoMaxRangeBlocks != null ? picoMaxRangeBlocks : base.picoMaxRangeBlocks,
-                    picoMaxModules != null ? picoMaxModules : base.picoMaxModules);
+                    picoMaxModules != null ? picoMaxModules : base.picoMaxModules,
+                    enableStageBlueprint != null ? enableStageBlueprint : base.enableStageBlueprint);
         }
     }
 }

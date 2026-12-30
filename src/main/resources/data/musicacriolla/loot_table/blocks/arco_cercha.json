@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "musicacriolla:arco_cercha"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "musicacriolla:blocks/arco_cercha"
+}

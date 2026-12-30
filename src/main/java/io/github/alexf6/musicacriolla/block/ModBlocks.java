@@ -7,6 +7,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
@@ -33,6 +34,19 @@ public final class ModBlocks {
             .sound(SoundType.METAL)
             .noOcclusion()
             .lightLevel(state -> state.getValue(PicoModuleBlock.PLAYING) ? 13 : 0));
+
+    public static final Block TARIMA = register("tarima", Block::new, speaker().mapColor(MapColor.COLOR_BLACK));
+    public static final Block CERCHA = register("cercha", RotatedPillarBlock::new, metal());
+    public static final Block ARCO_CERCHA = register("arco_cercha", ArchBlock::new, metal().lightLevel(state -> 11));
+    public static final Block LONA_TARIMA = register("lona_tarima", ArchBlock::new, metal().sound(SoundType.WOOL));
+    public static final Block CABEZA_MOVIL = register("cabeza_movil", MovingHeadBlock::new, metal());
+    public static final Block PANTALLA_LED = register("pantalla_led", PanelBlock::new, metal().lightLevel(state -> 12));
+    public static final Block PENDON = register("pendon", PanelBlock::new, metal().lightLevel(state -> 7));
+    public static final Block CONSOLA_DJ = register("consola_dj", ConsoleBlock::new, metal());
+
+    private static BlockBehaviour.Properties metal() {
+        return BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(1.5F, 6.0F).sound(SoundType.METAL).noOcclusion();
+    }
 
     private static BlockBehaviour.Properties speaker() {
         return BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE).strength(2.0F, 6.0F).sound(SoundType.WOOD);

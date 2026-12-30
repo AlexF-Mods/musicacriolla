@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "WWW",
+    "N N"
+  ],
+  "key": {
+    "W": "#minecraft:wool",
+    "N": "minecraft:iron_nugget"
+  },
+  "result": {
+    "id": "musicacriolla:lona_tarima",
+    "count": 16
+  }
+}

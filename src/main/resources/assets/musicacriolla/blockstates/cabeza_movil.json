@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "musicacriolla:block/cabeza_movil"
+    },
+    "hanging=true": {
+      "model": "musicacriolla:block/cabeza_movil",
+      "x": 180
+    }
+  }
+}

@@ -10,7 +10,7 @@ import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-/** Punto de entrada: el Picó, sus discos y los instrumentos. */
+/** Punto de entrada: el Picó, la tarima, los discos y los instrumentos. */
 public class MusicaCriollaMod implements ModInitializer {
 
     public static final String MOD_ID = "musicacriolla";

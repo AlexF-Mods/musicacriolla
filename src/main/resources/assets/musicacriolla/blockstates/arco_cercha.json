@@ -1,0 +1,169 @@
+{
+  "variants": {
+    "curve=0,facing=north": {
+      "model": "musicacriolla:block/arco_cercha_0"
+    },
+    "curve=0,facing=east": {
+      "model": "musicacriolla:block/arco_cercha_0",
+      "y": 90
+    },
+    "curve=0,facing=south": {
+      "model": "musicacriolla:block/arco_cercha_0",
+      "y": 180
+    },
+    "curve=0,facing=west": {
+      "model": "musicacriolla:block/arco_cercha_0",
+      "y": 270
+    },
+    "curve=1,facing=north": {
+      "model": "musicacriolla:block/arco_cercha_1"
+    },
+    "curve=1,facing=east": {
+      "model": "musicacriolla:block/arco_cercha_1",
+      "y": 90
+    },
+    "curve=1,facing=south": {
+      "model": "musicacriolla:block/arco_cercha_1",
+      "y": 180
+    },
+    "curve=1,facing=west": {
+      "model": "musicacriolla:block/arco_cercha_1",
+      "y": 270
+    },
+    "curve=2,facing=north": {
+      "model": "musicacriolla:block/arco_cercha_2"
+    },
+    "curve=2,facing=east": {
+      "model": "musicacriolla:block/arco_cercha_2",
+      "y": 90
+    },
+    "curve=2,facing=south": {
+      "model": "musicacriolla:block/arco_cercha_2",
+      "y": 180
+    },
+    "curve=2,facing=west": {
+      "model": "musicacriolla:block/arco_cercha_2",
+      "y": 270
+    },
+    "curve=3,facing=north": {
+      "model": "musicacriolla:block/arco_cercha_3"
+    },
+    "curve=3,facing=east": {
+      "model": "musicacriolla:block/arco_cercha_3",
+      "y": 90
+    },
+    "curve=3,facing=south": {
+      "model": "musicacriolla:block/arco_cercha_3",
+      "y": 180
+    },
+    "curve=3,facing=west": {
+      "model": "musicacriolla:block/arco_cercha_3",
+      "y": 270
+    },
+    "curve=4,facing=north": {
+      "model": "musicacriolla:block/arco_cercha_4"
+    },
+    "curve=4,facing=east": {
+      "model": "musicacriolla:block/arco_cercha_4",
+      "y": 90
+    },
+    "curve=4,facing=south": {
+      "model": "musicacriolla:block/arco_cercha_4",
+      "y": 180
+    },
+    "curve=4,facing=west": {
+      "model": "musicacriolla:block/arco_cercha_4",
+      "y": 270
+    },
+    "curve=5,facing=north": {
+      "model": "musicacriolla:block/arco_cercha_5"
+    },
+    "curve=5,facing=east": {
+      "model": "musicacriolla:block/arco_cercha_5",
+      "y": 90
+    },
+    "curve=5,facing=south": {
+      "model": "musicacriolla:block/arco_cercha_5",
+      "y": 180
+    },
+    "curve=5,facing=west": {
+      "model": "musicacriolla:block/arco_cercha_5",
+      "y": 270
+    },
+    "curve=6,facing=north": {
+      "model": "musicacriolla:block/arco_cercha_6"
+    },
+    "curve=6,facing=east": {
+      "model": "musicacriolla:block/arco_cercha_6",
+      "y": 90
+    },
+    "curve=6,facing=south": {
+      "model": "musicacriolla:block/arco_cercha_6",
+      "y": 180
+    },
+    "curve=6,facing=west": {
+      "model": "musicacriolla:block/arco_cercha_6",
+      "y": 270
+    },
+    "curve=7,facing=north": {
+      "model": "musicacriolla:block/arco_cercha_7"
+    },
+    "curve=7,facing=east": {
+      "model": "musicacriolla:block/arco_cercha_7",
+      "y": 90
+    },
+    "curve=7,facing=south": {
+      "model": "musicacriolla:block/arco_cercha_7",
+      "y": 180
+    },
+    "curve=7,facing=west": {
+      "model": "musicacriolla:block/arco_cercha_7",
+      "y": 270
+    },
+    "curve=8,facing=north": {
+      "model": "musicacriolla:block/arco_cercha_8"
+    },
+    "curve=8,facing=east": {
+      "model": "musicacriolla:block/arco_cercha_8",
+      "y": 90
+    },
+    "curve=8,facing=south": {
+      "model": "musicacriolla:block/arco_cercha_8",
+      "y": 180
+    },
+    "curve=8,facing=west": {
+      "model": "musicacriolla:block/arco_cercha_8",
+      "y": 270
+    },
+    "curve=9,facing=north": {
+      "model": "musicacriolla:block/arco_cercha_9"
+    },
+    "curve=9,facing=east": {
+      "model": "musicacriolla:block/arco_cercha_9",
+      "y": 90
+    },
+    "curve=9,facing=south": {
+      "model": "musicacriolla:block/arco_cercha_9",
+      "y": 180
+    },
+    "curve=9,facing=west": {
+      "model": "musicacriolla:block/arco_cercha_9",
+      "y": 270
+    },
+    "curve=10,facing=north": {
+      "model": "musicacriolla:block/arco_cercha_10"
+    },
+    "curve=10,facing=east": {
+      "model": "musicacriolla:block/arco_cercha_10",
+      "y": 90
+    },
+    "curve=10,facing=south": {
+      "model": "musicacriolla:block/arco_cercha_10",
+      "y": 180
+    },
+    "curve=10,facing=west": {
+      "model": "musicacriolla:block/arco_cercha_10",
+      "y": 270
+    }
+  }
+}

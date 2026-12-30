@@ -24,7 +24,7 @@ import java.util.List;
 import java.util.function.Function;
 
 /**
- * Registro de ítems: el Picó, los discos de música y los instrumentos.
+ * Registro de ítems: el Picó, la tarima, los discos de música y los instrumentos.
  */
 public final class ModItems {
 
@@ -44,6 +44,16 @@ public final class ModItems {
     public static final Item BAFLE_MEDIOS = registerBlockItem(ModBlocks.BAFLE_MEDIOS, FUNCTIONAL_ITEMS);
     public static final Item LUCES_PICO = registerBlockItem(ModBlocks.LUCES_PICO, FUNCTIONAL_ITEMS);
 
+    public static final Item TARIMA = registerBlockItem(ModBlocks.TARIMA, FUNCTIONAL_ITEMS);
+    public static final Item CERCHA = registerBlockItem(ModBlocks.CERCHA, FUNCTIONAL_ITEMS);
+    public static final Item ARCO_CERCHA = registerBlockItem(ModBlocks.ARCO_CERCHA, FUNCTIONAL_ITEMS);
+    public static final Item LONA_TARIMA = registerBlockItem(ModBlocks.LONA_TARIMA, FUNCTIONAL_ITEMS);
+    public static final Item CABEZA_MOVIL = registerBlockItem(ModBlocks.CABEZA_MOVIL, FUNCTIONAL_ITEMS);
+    public static final Item PANTALLA_LED = registerBlockItem(ModBlocks.PANTALLA_LED, FUNCTIONAL_ITEMS);
+    public static final Item PENDON = registerBlockItem(ModBlocks.PENDON, FUNCTIONAL_ITEMS);
+    public static final Item CONSOLA_DJ = registerBlockItem(ModBlocks.CONSOLA_DJ, FUNCTIONAL_ITEMS);
+    public static final Item PLANO_TARIMA = register("plano_tarima", props -> new StageBlueprintItem(props.stacksTo(1)));
+
     // Discos musicales para el Picó y Tocadiscos vanilla
     public static final Item DISCO_CUMBIA = registerMusicDisc("disco_cumbia", ModSounds.SONG_CUMBIA);
     public static final Item DISCO_VALLENATO = registerMusicDisc("disco_vallenato", ModSounds.SONG_VALLENATO);
@@ -54,6 +64,8 @@ public final class ModItems {
     public static final Item DISCO_MAPALE = registerMusicDisc("disco_mapale", ModSounds.SONG_MAPALE);
 
     static {
+        ALL_ITEMS.add(PLANO_TARIMA);
+        FUNCTIONAL_ITEMS.add(PLANO_TARIMA);
         for (InstrumentKind kind : InstrumentKind.values()) {
             Item item = register(kind.id(), props -> new PlayableInstrumentItem(kind, props.stacksTo(1)));
             ALL_ITEMS.add(item);

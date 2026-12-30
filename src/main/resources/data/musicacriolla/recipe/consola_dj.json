@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "NJN",
+    "III"
+  ],
+  "key": {
+    "N": "minecraft:note_block",
+    "J": "minecraft:redstone",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "musicacriolla:consola_dj",
+    "count": 1
+  }
+}

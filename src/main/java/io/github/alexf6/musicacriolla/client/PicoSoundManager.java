@@ -3,6 +3,10 @@ package io.github.alexf6.musicacriolla.client;
 import io.github.alexf6.musicacriolla.network.PicoSoundPayload;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
 import net.minecraft.client.Minecraft;
+import io.github.alexf6.musicacriolla.block.ModBlocks;
+import io.github.alexf6.musicacriolla.block.PicoBlock;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.sounds.SoundEvent;
@@ -43,6 +47,19 @@ public final class PicoSoundManager {
             prev.stopNow();
             Minecraft.getInstance().getSoundManager().stop(prev);
         }
+    }
+
+    /** Si hay un picó sonando a {@code range} bloques o menos. O(picós sonando). */
+    public static boolean isMusicNear(Level level, BlockPos pos, double range) {
+        for (BlockPos pico : ACTIVE.keySet()) {
+            if (pico.closerThan(pos, range)) {
+                BlockState state = level.getBlockState(pico);
+                if (state.is(ModBlocks.PICO) && state.getValue(PicoBlock.PLAYING)) {
+                    return true;
+                }
+            }
+        }
+        return false;
     }
 
     public static void stopAll() {

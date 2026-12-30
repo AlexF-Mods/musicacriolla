@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " B ",
+    "PCP",
+    " P "
+  ],
+  "key": {
+    "B": "minecraft:blue_dye",
+    "P": "minecraft:paper",
+    "C": "musicacriolla:cercha"
+  },
+  "result": {
+    "id": "musicacriolla:plano_tarima",
+    "count": 1
+  }
+}

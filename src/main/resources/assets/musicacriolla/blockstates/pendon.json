@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "musicacriolla:block/pendon"
+    },
+    "facing=east": {
+      "model": "musicacriolla:block/pendon",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "musicacriolla:block/pendon",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "musicacriolla:block/pendon",
+      "y": 270
+    }
+  }
+}

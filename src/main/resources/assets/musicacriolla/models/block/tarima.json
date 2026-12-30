@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "musicacriolla:block/tarima",
+    "bottom": "musicacriolla:block/tarima",
+    "side": "musicacriolla:block/tarima_lado"
+  }
+}

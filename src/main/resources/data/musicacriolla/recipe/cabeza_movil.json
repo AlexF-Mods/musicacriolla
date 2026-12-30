@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "I",
+    "L",
+    "R"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "L": "minecraft:redstone_lamp",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "musicacriolla:cabeza_movil",
+    "count": 2
+  }
+}

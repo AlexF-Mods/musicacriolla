@@ -1,0 +1,25 @@
+{
+  "parent": "musicacriolla:sound_wall",
+  "display": {
+    "icon": {
+      "id": "musicacriolla:plano_tarima"
+    },
+    "title": {
+      "translate": "advancements.musicacriolla.stage.title"
+    },
+    "description": {
+      "translate": "advancements.musicacriolla.stage.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "built": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "built"
+    ]
+  ]
+}

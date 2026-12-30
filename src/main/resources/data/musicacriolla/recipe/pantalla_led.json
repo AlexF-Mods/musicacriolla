@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "GGG",
+    "RSR",
+    "III"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "R": "minecraft:redstone",
+    "S": "minecraft:glowstone_dust",
+    "I": "minecraft:iron_nugget"
+  },
+  "result": {
+    "id": "musicacriolla:pantalla_led",
+    "count": 8
+  }
+}

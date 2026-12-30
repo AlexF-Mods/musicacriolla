@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "musicacriolla:block/consola_dj"
+    },
+    "facing=east": {
+      "model": "musicacriolla:block/consola_dj",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "musicacriolla:block/consola_dj",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "musicacriolla:block/consola_dj",
+      "y": 270
+    }
+  }
+}

@@ -5,7 +5,8 @@
 ### Añadido
 - Discos de porro, champeta y mapalé.
 - Cinco instrumentos que se tocan: acordeón, gaita, caja vallenata, guacharaca y maracas.
-- Seis logros.
+- Siete logros.
+- Escenario completo: plano que arma y desarma la tarima, y sus piezas (tarima, cercha, arco, lona, pantalla LED, pendón, cabeza móvil y consola de DJ).
 - Picó ampliable: bafles de bajos, bafles de medios y luces que se encienden con él y aumentan su alcance.
 - Picó costeño y cuatro discos, separados de `puebloyparamo`.
 - Alias de los ids antiguos y copia de la configuración antigua: los mundos existentes no pierden nada.
