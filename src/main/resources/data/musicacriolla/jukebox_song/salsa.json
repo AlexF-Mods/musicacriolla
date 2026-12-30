@@ -3,6 +3,6 @@
   "description": {
     "translate": "jukebox_song.musicacriolla.salsa"
   },
-  "length_in_seconds": 24.0,
+  "length_in_seconds": 115.15,
   "sound_event": "musicacriolla:music_disc.salsa"
 }

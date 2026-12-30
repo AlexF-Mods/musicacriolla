@@ -15,6 +15,30 @@
       }
     ]
   },
+  "music_disc.porro": {
+    "sounds": [
+      {
+        "name": "musicacriolla:music_disc/porro",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.champeta": {
+    "sounds": [
+      {
+        "name": "musicacriolla:music_disc/champeta",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.mapale": {
+    "sounds": [
+      {
+        "name": "musicacriolla:music_disc/mapale",
+        "stream": true
+      }
+    ]
+  },
   "music_disc.salsa": {
     "sounds": [
       {
@@ -29,6 +53,72 @@
         "name": "musicacriolla:music_disc/rap_local",
         "stream": true
       }
+    ]
+  },
+  "instrument.acordeon.low": {
+    "subtitle": "subtitles.musicacriolla.acordeon",
+    "sounds": [
+      "musicacriolla:instrument/acordeon/low"
+    ]
+  },
+  "instrument.acordeon.high": {
+    "subtitle": "subtitles.musicacriolla.acordeon",
+    "sounds": [
+      "musicacriolla:instrument/acordeon/high"
+    ]
+  },
+  "instrument.gaita.low": {
+    "subtitle": "subtitles.musicacriolla.gaita",
+    "sounds": [
+      "musicacriolla:instrument/gaita/low"
+    ]
+  },
+  "instrument.gaita.high": {
+    "subtitle": "subtitles.musicacriolla.gaita",
+    "sounds": [
+      "musicacriolla:instrument/gaita/high"
+    ]
+  },
+  "instrument.caja_vallenata.bajo": {
+    "subtitle": "subtitles.musicacriolla.caja_vallenata",
+    "sounds": [
+      "musicacriolla:instrument/caja_vallenata/bajo"
+    ]
+  },
+  "instrument.caja_vallenata.abierto": {
+    "subtitle": "subtitles.musicacriolla.caja_vallenata",
+    "sounds": [
+      "musicacriolla:instrument/caja_vallenata/abierto"
+    ]
+  },
+  "instrument.caja_vallenata.quemado": {
+    "subtitle": "subtitles.musicacriolla.caja_vallenata",
+    "sounds": [
+      "musicacriolla:instrument/caja_vallenata/quemado"
+    ]
+  },
+  "instrument.guacharaca.corto": {
+    "subtitle": "subtitles.musicacriolla.guacharaca",
+    "sounds": [
+      "musicacriolla:instrument/guacharaca/corto"
+    ]
+  },
+  "instrument.guacharaca.largo": {
+    "subtitle": "subtitles.musicacriolla.guacharaca",
+    "sounds": [
+      "musicacriolla:instrument/guacharaca/largo"
+    ]
+  },
+  "instrument.maracas.suave": {
+    "subtitle": "subtitles.musicacriolla.maracas",
+    "sounds": [
+      "musicacriolla:instrument/maracas/suave"
+    ]
+  },
+  "instrument.maracas.fuerte": {
+    "subtitle": "subtitles.musicacriolla.maracas",
+    "sounds": [
+      "musicacriolla:instrument/maracas/fuerte"
     ]
   }
 }

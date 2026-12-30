@@ -1,0 +1,110 @@
+{
+  "parent": "musicacriolla:pico",
+  "display": {
+    "icon": {
+      "id": "musicacriolla:disco_porro"
+    },
+    "title": {
+      "translate": "advancements.musicacriolla.all_discs.title"
+    },
+    "description": {
+      "translate": "advancements.musicacriolla.all_discs.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "disco_cumbia": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "musicacriolla:disco_cumbia"
+          }
+        ]
+      }
+    },
+    "disco_vallenato": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "musicacriolla:disco_vallenato"
+          }
+        ]
+      }
+    },
+    "disco_porro": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "musicacriolla:disco_porro"
+          }
+        ]
+      }
+    },
+    "disco_champeta": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "musicacriolla:disco_champeta"
+          }
+        ]
+      }
+    },
+    "disco_mapale": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "musicacriolla:disco_mapale"
+          }
+        ]
+      }
+    },
+    "disco_salsa": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "musicacriolla:disco_salsa"
+          }
+        ]
+      }
+    },
+    "disco_rap_local": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "musicacriolla:disco_rap_local"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "disco_cumbia"
+    ],
+    [
+      "disco_vallenato"
+    ],
+    [
+      "disco_porro"
+    ],
+    [
+      "disco_champeta"
+    ],
+    [
+      "disco_mapale"
+    ],
+    [
+      "disco_salsa"
+    ],
+    [
+      "disco_rap_local"
+    ]
+  ]
+}

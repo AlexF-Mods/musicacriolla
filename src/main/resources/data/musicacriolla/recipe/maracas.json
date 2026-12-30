@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PP",
+    "SS"
+  ],
+  "key": {
+    "P": "minecraft:melon_seeds",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "musicacriolla:maracas"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "parent": "musicacriolla:instrument",
+  "display": {
+    "icon": {
+      "id": "musicacriolla:caja_vallenata"
+    },
+    "title": {
+      "translate": "advancements.musicacriolla.all_instruments.title"
+    },
+    "description": {
+      "translate": "advancements.musicacriolla.all_instruments.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "acordeon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "musicacriolla:acordeon"
+          }
+        ]
+      }
+    },
+    "gaita": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "musicacriolla:gaita"
+          }
+        ]
+      }
+    },
+    "caja_vallenata": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "musicacriolla:caja_vallenata"
+          }
+        ]
+      }
+    },
+    "guacharaca": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "musicacriolla:guacharaca"
+          }
+        ]
+      }
+    },
+    "maracas": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "musicacriolla:maracas"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "acordeon"
+    ],
+    [
+      "gaita"
+    ],
+    [
+      "caja_vallenata"
+    ],
+    [
+      "guacharaca"
+    ],
+    [
+      "maracas"
+    ]
+  ]
+}

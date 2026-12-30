@@ -1,0 +1,8 @@
+{
+  "comparator_output": 11,
+  "description": {
+    "translate": "jukebox_song.musicacriolla.porro"
+  },
+  "length_in_seconds": 116.5,
+  "sound_event": "musicacriolla:music_disc.porro"
+}

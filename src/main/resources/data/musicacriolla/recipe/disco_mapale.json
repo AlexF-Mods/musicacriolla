@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "FMF",
+    " F "
+  ],
+  "key": {
+    "F": "minecraft:flint",
+    "M": "minecraft:leather"
+  },
+  "result": {
+    "id": "musicacriolla:disco_mapale"
+  }
+}

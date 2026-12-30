@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "N B",
+    " B ",
+    "B S"
+  ],
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "B": "minecraft:bamboo",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "musicacriolla:guacharaca"
+  }
+}

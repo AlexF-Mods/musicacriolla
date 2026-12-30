@@ -1,0 +1,32 @@
+{
+  "parent": "musicacriolla:root",
+  "display": {
+    "icon": {
+      "id": "musicacriolla:pico"
+    },
+    "title": {
+      "translate": "advancements.musicacriolla.pico.title"
+    },
+    "description": {
+      "translate": "advancements.musicacriolla.pico.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "musicacriolla:pico"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ]
+}

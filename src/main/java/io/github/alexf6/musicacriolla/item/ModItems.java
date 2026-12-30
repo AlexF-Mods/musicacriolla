@@ -24,13 +24,14 @@ import java.util.List;
 import java.util.function.Function;
 
 /**
- * Registro de ítems: el Picó y los discos de música.
+ * Registro de ítems: el Picó, los discos de música y los instrumentos.
  */
 public final class ModItems {
 
     private static final List<Item> ALL_ITEMS = new ArrayList<>();
     private static final List<Item> FUNCTIONAL_ITEMS = new ArrayList<>();
     private static final List<Item> DISC_ITEMS = new ArrayList<>();
+    private static final List<Item> INSTRUMENT_ITEMS = new ArrayList<>();
 
     private static final ResourceKey<CreativeModeTab> TAB_KEY = ResourceKey.create(
             Registries.CREATIVE_MODE_TAB,
@@ -44,6 +45,17 @@ public final class ModItems {
     public static final Item DISCO_VALLENATO = registerMusicDisc("disco_vallenato", ModSounds.SONG_VALLENATO);
     public static final Item DISCO_SALSA = registerMusicDisc("disco_salsa", ModSounds.SONG_SALSA);
     public static final Item DISCO_RAP_LOCAL = registerMusicDisc("disco_rap_local", ModSounds.SONG_RAP_LOCAL);
+    public static final Item DISCO_PORRO = registerMusicDisc("disco_porro", ModSounds.SONG_PORRO);
+    public static final Item DISCO_CHAMPETA = registerMusicDisc("disco_champeta", ModSounds.SONG_CHAMPETA);
+    public static final Item DISCO_MAPALE = registerMusicDisc("disco_mapale", ModSounds.SONG_MAPALE);
+
+    static {
+        for (InstrumentKind kind : InstrumentKind.values()) {
+            Item item = register(kind.id(), props -> new PlayableInstrumentItem(kind, props.stacksTo(1)));
+            ALL_ITEMS.add(item);
+            INSTRUMENT_ITEMS.add(item);
+        }
+    }
 
     private ModItems() {
     }
@@ -90,6 +102,9 @@ public final class ModItems {
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS)
                 .register(tab -> FUNCTIONAL_ITEMS.forEach(tab::accept));
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
-                .register(tab -> DISC_ITEMS.forEach(tab::accept));
+                .register(tab -> {
+                    DISC_ITEMS.forEach(tab::accept);
+                    INSTRUMENT_ITEMS.forEach(tab::accept);
+                });
     }
 }

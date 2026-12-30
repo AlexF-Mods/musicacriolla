@@ -28,7 +28,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 
 /**
  * Equipo de sonido tradicional costeño (Picó) colorido.
- * Reproduce discos personalizados (cumbia, vallenato, salsa y rap local) y discos vanilla
+ * Reproduce discos personalizados y discos vanilla
  * a largo alcance con notas musicales y ambiente festivo.
  */
 public class PicoBlock extends FacingEntityBlock {

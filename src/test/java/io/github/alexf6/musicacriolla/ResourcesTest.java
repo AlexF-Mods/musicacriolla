@@ -3,8 +3,12 @@ package io.github.alexf6.musicacriolla;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import java.io.IOException;
+import java.nio.ByteBuffer;
+import java.nio.ByteOrder;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
@@ -21,6 +25,10 @@ class ResourcesTest {
     private static final String ID = "musicacriolla";
     private static final Path ROOT = Path.of("src/main/resources");
     private static final Path ASSETS = ROOT.resolve("assets/" + ID);
+    /** "OggS" en little endian. */
+    private static final int OGG_PAGE = 0x5367674F;
+    /** Tras la cabecera de la primera página, de 28 bytes, empieza la identificación de Vorbis. */
+    private static final int FIRST_PACKET = 28;
     private static final Pattern REFERENCE = Pattern.compile("\"" + ID + ":((?:block|item)/[a-z0-9_/]+)\"");
 
     @Test
@@ -57,6 +65,53 @@ class ResourcesTest {
         for (Path file : jsonFiles(ASSETS.resolve("blockstates"))) {
             assertTrue(Files.exists(ROOT.resolve("data/" + ID + "/loot_table/blocks/" + file.getFileName())), file.toString());
         }
+    }
+
+    @Test
+    void everySoundHasItsFileAndSubtitle() throws IOException {
+        Set<String> texts = keys(ASSETS.resolve("lang/en_us.json"));
+        JsonObject events = JsonParser.parseString(Files.readString(ASSETS.resolve("sounds.json"))).getAsJsonObject();
+        for (String event : events.keySet()) {
+            JsonObject definition = events.getAsJsonObject(event);
+            for (JsonElement sound : definition.getAsJsonArray("sounds")) {
+                String name = sound.isJsonObject() ? sound.getAsJsonObject().get("name").getAsString() : sound.getAsString();
+                assertTrue(Files.exists(ASSETS.resolve("sounds/" + name.replace(ID + ":", "") + ".ogg")), name);
+            }
+            if (definition.has("subtitle")) {
+                assertTrue(texts.contains(definition.get("subtitle").getAsString()), event);
+            }
+        }
+    }
+
+    @Test
+    void everyDiscHasASongWithItsRealLength() throws IOException {
+        for (Path file : jsonFiles(ROOT.resolve("data/" + ID + "/jukebox_song"))) {
+            JsonObject song = JsonParser.parseString(Files.readString(file)).getAsJsonObject();
+            String name = file.getFileName().toString().replace(".json", "");
+            assertEquals(oggSeconds(ASSETS.resolve("sounds/music_disc/" + name + ".ogg")),
+                    song.get("length_in_seconds").getAsDouble(), 0.1, name);
+            assertTrue(Files.exists(ASSETS.resolve("items/disco_" + name + ".json")), name);
+        }
+    }
+
+    @Test
+    void everyAdvancementIsTranslated() throws IOException {
+        Set<String> texts = keys(ASSETS.resolve("lang/en_us.json"));
+        for (Path file : jsonFiles(ROOT.resolve("data/" + ID + "/advancement"))) {
+            String name = file.getFileName().toString().replace(".json", "");
+            assertTrue(texts.contains("advancements." + ID + "." + name + ".title"), name);
+            assertTrue(texts.contains("advancements." + ID + "." + name + ".description"), name);
+        }
+    }
+
+    /** Duración de un Ogg Vorbis: la posición, en muestras, de su última página entre la frecuencia de muestreo. */
+    private static double oggSeconds(Path file) throws IOException {
+        ByteBuffer data = ByteBuffer.wrap(Files.readAllBytes(file)).order(ByteOrder.LITTLE_ENDIAN);
+        int lastPage = data.capacity() - 4;
+        while (data.getInt(lastPage) != OGG_PAGE) {
+            lastPage--;
+        }
+        return data.getLong(lastPage + 6) / (double) data.getInt(FIRST_PACKET + 12);
     }
 
     private static Set<String> keys(Path file) throws IOException {

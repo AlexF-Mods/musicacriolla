@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PRP",
+    "NLN",
+    "PRP"
+  ],
+  "key": {
+    "P": "#minecraft:planks",
+    "R": "minecraft:red_dye",
+    "N": "minecraft:iron_nugget",
+    "L": "minecraft:leather"
+  },
+  "result": {
+    "id": "musicacriolla:acordeon"
+  }
+}

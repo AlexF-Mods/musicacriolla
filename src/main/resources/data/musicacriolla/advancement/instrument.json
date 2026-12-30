@@ -1,0 +1,38 @@
+{
+  "parent": "musicacriolla:root",
+  "display": {
+    "icon": {
+      "id": "musicacriolla:acordeon"
+    },
+    "title": {
+      "translate": "advancements.musicacriolla.instrument.title"
+    },
+    "description": {
+      "translate": "advancements.musicacriolla.instrument.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "musicacriolla:acordeon",
+              "musicacriolla:gaita",
+              "musicacriolla:caja_vallenata",
+              "musicacriolla:guacharaca",
+              "musicacriolla:maracas"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has"
+    ]
+  ]
+}

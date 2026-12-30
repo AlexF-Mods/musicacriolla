@@ -1,0 +1,8 @@
+{
+  "comparator_output": 9,
+  "description": {
+    "translate": "jukebox_song.musicacriolla.mapale"
+  },
+  "length_in_seconds": 117.05,
+  "sound_event": "musicacriolla:music_disc.mapale"
+}

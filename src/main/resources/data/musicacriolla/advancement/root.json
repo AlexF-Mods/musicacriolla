@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "id": "musicacriolla:pico"
+    },
+    "title": {
+      "translate": "advancements.musicacriolla.root.title"
+    },
+    "description": {
+      "translate": "advancements.musicacriolla.root.description"
+    },
+    "frame": "task",
+    "background": "minecraft:block/yellow_terracotta",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "any": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "musicacriolla:pico",
+              "musicacriolla:disco_cumbia",
+              "musicacriolla:disco_vallenato",
+              "musicacriolla:disco_porro",
+              "musicacriolla:disco_champeta",
+              "musicacriolla:disco_mapale",
+              "musicacriolla:disco_salsa",
+              "musicacriolla:disco_rap_local",
+              "musicacriolla:acordeon",
+              "musicacriolla:gaita",
+              "musicacriolla:caja_vallenata",
+              "musicacriolla:guacharaca",
+              "musicacriolla:maracas"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "any"
+    ]
+  ]
+}

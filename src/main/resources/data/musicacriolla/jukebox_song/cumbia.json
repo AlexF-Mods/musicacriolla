@@ -3,6 +3,6 @@
   "description": {
     "translate": "jukebox_song.musicacriolla.cumbia"
   },
-  "length_in_seconds": 24.0,
+  "length_in_seconds": 115.55,
   "sound_event": "musicacriolla:music_disc.cumbia"
 }
