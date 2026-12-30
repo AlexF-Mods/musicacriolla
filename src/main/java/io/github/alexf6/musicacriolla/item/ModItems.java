@@ -40,6 +40,10 @@ public final class ModItems {
 
     public static final Item PICO = registerBlockItem(ModBlocks.PICO, FUNCTIONAL_ITEMS);
 
+    public static final Item BAFLE_BAJOS = registerBlockItem(ModBlocks.BAFLE_BAJOS, FUNCTIONAL_ITEMS);
+    public static final Item BAFLE_MEDIOS = registerBlockItem(ModBlocks.BAFLE_MEDIOS, FUNCTIONAL_ITEMS);
+    public static final Item LUCES_PICO = registerBlockItem(ModBlocks.LUCES_PICO, FUNCTIONAL_ITEMS);
+
     // Discos musicales para el Picó y Tocadiscos vanilla
     public static final Item DISCO_CUMBIA = registerMusicDisc("disco_cumbia", ModSounds.SONG_CUMBIA);
     public static final Item DISCO_VALLENATO = registerMusicDisc("disco_vallenato", ModSounds.SONG_VALLENATO);

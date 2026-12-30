@@ -1,0 +1,25 @@
+{
+  "parent": "musicacriolla:pico",
+  "display": {
+    "icon": {
+      "id": "musicacriolla:bafle_bajos"
+    },
+    "title": {
+      "translate": "advancements.musicacriolla.sound_wall.title"
+    },
+    "description": {
+      "translate": "advancements.musicacriolla.sound_wall.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "built": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "built"
+    ]
+  ]
+}

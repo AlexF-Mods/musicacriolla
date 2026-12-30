@@ -5,13 +5,17 @@
 ### Añadido
 - Discos de porro, champeta y mapalé.
 - Cinco instrumentos que se tocan: acordeón, gaita, caja vallenata, guacharaca y maracas.
-- Cinco logros.
+- Seis logros.
+- Picó ampliable: bafles de bajos, bafles de medios y luces que se encienden con él y aumentan su alcance.
 - Picó costeño y cuatro discos, separados de `puebloyparamo`.
 - Alias de los ids antiguos y copia de la configuración antigua: los mundos existentes no pierden nada.
 
 ### Cambiado
+- El picó se rediseñó: gabinete pintado a mano, parlante redondo y tornamesa encima. Ahora ocupa el bloque entero.
+- El alcance del sonido lo decide el servidor.
 - Canciones nuevas y completas, de unos 2 minutos, en los cuatro discos que ya existían. Antes duraban 24 segundos.
 
 ### Corregido
+- Si una explosión o un comando quitaba el picó, el disco se perdía.
 - Quien llegaba a un picó con la canción empezada no oía nada hasta el siguiente disco. Ahora la oye por donde va, también al volver a entrar al mundo.
 - La canción podía cortarse nada más empezar si el aviso llegaba antes que el estado del picó.

@@ -41,5 +41,10 @@
   "advancements.musicacriolla.all_instruments.title": "Conjunto de una sola persona",
   "advancements.musicacriolla.all_instruments.description": "Reúne los cinco instrumentos",
   "advancements.musicacriolla.all_discs.title": "Coleccionista de discos",
-  "advancements.musicacriolla.all_discs.description": "Reúne los siete discos"
+  "advancements.musicacriolla.all_discs.description": "Reúne los siete discos",
+  "block.musicacriolla.bafle_bajos": "Bafle de bajos",
+  "block.musicacriolla.bafle_medios": "Bafle de medios",
+  "block.musicacriolla.luces_pico": "Luces de picó",
+  "advancements.musicacriolla.sound_wall.title": "Muro de sonido",
+  "advancements.musicacriolla.sound_wall.description": "Pon música en un picó con 12 bafles o luces unidos"
 }

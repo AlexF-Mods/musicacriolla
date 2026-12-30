@@ -1,6 +1,5 @@
 package io.github.alexf6.musicacriolla.network;
 
-import io.github.alexf6.musicacriolla.MusicaCriollaConfig;
 import java.util.Collection;
 import java.util.Set;
 import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
@@ -27,15 +26,15 @@ public final class ModNetworking {
     }
 
     /** Pone la canción a quien no la esté oyendo ya: {@code listeners} se actualiza con quienes la oyen. */
-    public static void startPicoSound(BlockEntity pico, Identifier soundId, int elapsedTicks, Set<ServerPlayer> listeners) {
+    public static void startPicoSound(BlockEntity pico, Identifier soundId, int elapsedTicks, int range,
+            Set<ServerPlayer> listeners) {
         // Solo quien tiene el chunk cargado: su cliente necesita ver el picó. Al alejarse sin descargarlo, la
         // canción le sigue sonando en silencio, así que al volver no hay que enviarla otra vez.
         Collection<ServerPlayer> tracking = PlayerLookup.tracking(pico);
         listeners.removeIf(player -> player.isRemoved() || !tracking.contains(player));
-        int range = MusicaCriollaConfig.get().picoAudioRangeBlocks() + RANGE_MARGIN_BLOCKS;
-        double rangeSqr = (double) range * range;
+        double rangeSqr = Math.pow(range + RANGE_MARGIN_BLOCKS, 2);
         Vec3 center = Vec3.atCenterOf(pico.getBlockPos());
-        PicoSoundPayload payload = new PicoSoundPayload(pico.getBlockPos(), soundId, true, elapsedTicks);
+        PicoSoundPayload payload = new PicoSoundPayload(pico.getBlockPos(), soundId, true, elapsedTicks, range);
         for (ServerPlayer player : tracking) {
             if (player.distanceToSqr(center) <= rangeSqr && listeners.add(player)) {
                 ServerPlayNetworking.send(player, payload);
@@ -44,7 +43,7 @@ public final class ModNetworking {
     }
 
     public static void stopPicoSound(BlockEntity pico, Identifier soundId) {
-        PicoSoundPayload payload = new PicoSoundPayload(pico.getBlockPos(), soundId, false, 0);
+        PicoSoundPayload payload = new PicoSoundPayload(pico.getBlockPos(), soundId, false, 0, 0);
         for (ServerPlayer player : PlayerLookup.tracking(pico)) {
             ServerPlayNetworking.send(player, payload);
         }

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "PLP",
+    "INI",
+    "PRP"
+  ],
+  "key": {
+    "P": "#minecraft:planks",
+    "L": "#minecraft:wool",
+    "I": "minecraft:iron_ingot",
+    "N": "minecraft:note_block",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "musicacriolla:bafle_bajos",
+    "count": 4
+  }
+}

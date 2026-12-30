@@ -27,9 +27,9 @@ class MusicaCriollaConfigTest {
     @Test
     void takesTheValuesFromTheOldModOnlyUntilItHasItsOwn() throws IOException {
         Files.writeString(dir.resolve("puebloyparamo.json"), "{\"enablePicoPartyBuff\": false, \"picoAudioRangeBlocks\": 32}");
-        assertEquals(new MusicaCriollaConfig(false, 32), load());
+        assertEquals(new MusicaCriollaConfig(false, 32, 128, 64), load());
         Files.writeString(dir.resolve("puebloyparamo.json"), "{}");
-        assertEquals(new MusicaCriollaConfig(false, 32), load());
+        assertEquals(new MusicaCriollaConfig(false, 32, 128, 64), load());
     }
 
     @Test
@@ -43,7 +43,7 @@ class MusicaCriollaConfigTest {
 
     @Test
     void outOfRangeValuesAreClamped() {
-        assertEquals(96, new MusicaCriollaConfig(true, 250).picoAudioRangeBlocks());
-        assertEquals(16, new MusicaCriollaConfig(true, -2).picoAudioRangeBlocks());
+        assertEquals(new MusicaCriollaConfig(true, 96, 192, 256), new MusicaCriollaConfig(true, 250, 900, 5000));
+        assertEquals(new MusicaCriollaConfig(true, 16, 16, 0), new MusicaCriollaConfig(true, -2, -2, -2));
     }
 }

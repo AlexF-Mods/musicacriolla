@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "III",
+    "ALR"
+  ],
+  "key": {
+    "I": "minecraft:iron_nugget",
+    "A": "minecraft:light_blue_dye",
+    "L": "minecraft:redstone_lamp",
+    "R": "minecraft:red_dye"
+  },
+  "result": {
+    "id": "musicacriolla:luces_pico",
+    "count": 4
+  }
+}

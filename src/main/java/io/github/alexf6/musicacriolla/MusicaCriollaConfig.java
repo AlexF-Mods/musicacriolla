@@ -16,17 +16,24 @@ import net.fabricmc.loader.api.FabricLoader;
  * <p>
  * Estas opciones vivían en {@code config/puebloyparamo.json}: una clave que falte aquí toma el valor que tuviera allí.
  */
-public record MusicaCriollaConfig(boolean enablePicoPartyBuff, int picoAudioRangeBlocks) {
+public record MusicaCriollaConfig(
+        boolean enablePicoPartyBuff,
+        int picoAudioRangeBlocks,
+        int picoMaxRangeBlocks,
+        int picoMaxModules
+) {
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
     private static final String FILE_NAME = "musicacriolla.json";
     private static final String LEGACY_FILE_NAME = "puebloyparamo.json";
 
     public MusicaCriollaConfig {
         picoAudioRangeBlocks = Math.clamp(picoAudioRangeBlocks, 16, 96);
+        picoMaxRangeBlocks = Math.clamp(picoMaxRangeBlocks, picoAudioRangeBlocks, 192);
+        picoMaxModules = Math.clamp(picoMaxModules, 0, 256);
     }
 
     public static MusicaCriollaConfig defaults() {
-        return new MusicaCriollaConfig(true, 48);
+        return new MusicaCriollaConfig(true, 48, 128, 64);
     }
 
     public static MusicaCriollaConfig get() {
@@ -93,11 +100,15 @@ public record MusicaCriollaConfig(boolean enablePicoPartyBuff, int picoAudioRang
     private static final class Raw {
         Boolean enablePicoPartyBuff;
         Integer picoAudioRangeBlocks;
+        Integer picoMaxRangeBlocks;
+        Integer picoMaxModules;
 
         MusicaCriollaConfig over(MusicaCriollaConfig base) {
             return new MusicaCriollaConfig(
                     enablePicoPartyBuff != null ? enablePicoPartyBuff : base.enablePicoPartyBuff,
-                    picoAudioRangeBlocks != null ? picoAudioRangeBlocks : base.picoAudioRangeBlocks);
+                    picoAudioRangeBlocks != null ? picoAudioRangeBlocks : base.picoAudioRangeBlocks,
+                    picoMaxRangeBlocks != null ? picoMaxRangeBlocks : base.picoMaxRangeBlocks,
+                    picoMaxModules != null ? picoMaxModules : base.picoMaxModules);
         }
     }
 }

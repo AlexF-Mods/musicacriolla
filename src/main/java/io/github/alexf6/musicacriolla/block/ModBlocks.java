@@ -27,6 +27,17 @@ public final class ModBlocks {
                     .sound(SoundType.WOOD)
     );
 
+    public static final Block BAFLE_BAJOS = register("bafle_bajos", p -> new BassSpeakerBlock(4, p), speaker());
+    public static final Block BAFLE_MEDIOS = register("bafle_medios", p -> new PicoModuleBlock(3, p), speaker());
+    public static final Block LUCES_PICO = register("luces_pico", PicoLightsBlock::new, speaker()
+            .sound(SoundType.METAL)
+            .noOcclusion()
+            .lightLevel(state -> state.getValue(PicoModuleBlock.PLAYING) ? 13 : 0));
+
+    private static BlockBehaviour.Properties speaker() {
+        return BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE).strength(2.0F, 6.0F).sound(SoundType.WOOD);
+    }
+
     private static Block register(
             String name,
             Function<BlockBehaviour.Properties, Block> factory,

@@ -12,7 +12,6 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntity;
@@ -23,8 +22,6 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.phys.BlockHitResult;
-import net.minecraft.world.phys.shapes.CollisionContext;
-import net.minecraft.world.phys.shapes.VoxelShape;
 
 /**
  * Equipo de sonido tradicional costeño (Picó) colorido.
@@ -34,8 +31,6 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 public class PicoBlock extends FacingEntityBlock {
 
     public static final BooleanProperty PLAYING = BooleanProperty.create("playing");
-
-    private static final VoxelShape SHAPE = Block.box(1.5, 0.0, 1.5, 14.5, 15.0, 14.5);
 
     public PicoBlock(BlockBehaviour.Properties properties) {
         super(properties);
@@ -49,11 +44,6 @@ public class PicoBlock extends FacingEntityBlock {
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
         builder.add(FACING, PLAYING);
-    }
-
-    @Override
-    protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
-        return SHAPE;
     }
 
     @Override
@@ -111,14 +101,6 @@ public class PicoBlock extends FacingEntityBlock {
             pico.ejectRecord((ServerLevel) level, player);
         }
         return true;
-    }
-
-    @Override
-    public BlockState playerWillDestroy(Level level, BlockPos pos, BlockState state, Player player) {
-        if (level instanceof ServerLevel serverLevel && level.getBlockEntity(pos) instanceof PicoBlockEntity pico) {
-            pico.stopAndDrop(serverLevel);
-        }
-        return super.playerWillDestroy(level, pos, state, player);
     }
 
     @Override

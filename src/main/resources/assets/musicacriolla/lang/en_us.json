@@ -41,5 +41,10 @@
   "advancements.musicacriolla.all_instruments.title": "One-Person Band",
   "advancements.musicacriolla.all_instruments.description": "Collect all five instruments",
   "advancements.musicacriolla.all_discs.title": "Record Collector",
-  "advancements.musicacriolla.all_discs.description": "Collect all seven discs"
+  "advancements.musicacriolla.all_discs.description": "Collect all seven discs",
+  "block.musicacriolla.bafle_bajos": "Picó Bass Cabinet",
+  "block.musicacriolla.bafle_medios": "Picó Horn Cabinet",
+  "block.musicacriolla.luces_pico": "Picó Lights",
+  "advancements.musicacriolla.sound_wall.title": "Wall of Sound",
+  "advancements.musicacriolla.sound_wall.description": "Play music on a picó with 12 cabinets or lights attached"
 }

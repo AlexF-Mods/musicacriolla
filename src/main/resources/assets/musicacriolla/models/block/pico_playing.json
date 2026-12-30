@@ -1,43 +1,69 @@
 {
   "parent": "minecraft:block/block",
   "textures": {
-    "front": "musicacriolla:block/pico_front_playing",
     "side": "musicacriolla:block/pico_side",
+    "back": "musicacriolla:block/pico_back",
     "top": "musicacriolla:block/pico_top",
-    "particle": "musicacriolla:block/pico_front_playing"
+    "front": "musicacriolla:block/pico_front_playing",
+    "particle": "musicacriolla:block/pico_back"
   },
   "elements": [
     {
       "from": [
-        1.5,
         0,
-        1.5
+        0,
+        0
       ],
       "to": [
-        14.5,
-        15,
-        14.5
+        16,
+        16,
+        16
       ],
       "faces": {
         "north": {
-          "texture": "#front"
+          "texture": "#front",
+          "cullface": "north"
         },
         "south": {
-          "texture": "#side"
+          "texture": "#back",
+          "cullface": "south"
         },
         "east": {
-          "texture": "#side"
+          "texture": "#side",
+          "cullface": "east"
         },
         "west": {
-          "texture": "#side"
+          "texture": "#side",
+          "cullface": "west"
         },
         "up": {
-          "texture": "#top"
+          "texture": "#top",
+          "cullface": "up"
         },
         "down": {
-          "texture": "#top"
+          "texture": "#back",
+          "cullface": "down"
         }
       }
     }
-  ]
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        135,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.625,
+        0.625,
+        0.625
+      ]
+    }
+  }
 }

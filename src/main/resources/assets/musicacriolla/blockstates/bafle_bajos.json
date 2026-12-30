@@ -1,0 +1,154 @@
+{
+  "variants": {
+    "facing=north,part=single,playing=false": {
+      "model": "musicacriolla:block/bafle_bajos"
+    },
+    "facing=north,part=top_left,playing=false": {
+      "model": "musicacriolla:block/bafle_gigante_top_left"
+    },
+    "facing=north,part=top_right,playing=false": {
+      "model": "musicacriolla:block/bafle_gigante_top_right"
+    },
+    "facing=north,part=bottom_left,playing=false": {
+      "model": "musicacriolla:block/bafle_gigante_bottom_left"
+    },
+    "facing=north,part=bottom_right,playing=false": {
+      "model": "musicacriolla:block/bafle_gigante_bottom_right"
+    },
+    "facing=east,part=single,playing=false": {
+      "model": "musicacriolla:block/bafle_bajos",
+      "y": 90
+    },
+    "facing=east,part=top_left,playing=false": {
+      "model": "musicacriolla:block/bafle_gigante_top_left",
+      "y": 90
+    },
+    "facing=east,part=top_right,playing=false": {
+      "model": "musicacriolla:block/bafle_gigante_top_right",
+      "y": 90
+    },
+    "facing=east,part=bottom_left,playing=false": {
+      "model": "musicacriolla:block/bafle_gigante_bottom_left",
+      "y": 90
+    },
+    "facing=east,part=bottom_right,playing=false": {
+      "model": "musicacriolla:block/bafle_gigante_bottom_right",
+      "y": 90
+    },
+    "facing=south,part=single,playing=false": {
+      "model": "musicacriolla:block/bafle_bajos",
+      "y": 180
+    },
+    "facing=south,part=top_left,playing=false": {
+      "model": "musicacriolla:block/bafle_gigante_top_left",
+      "y": 180
+    },
+    "facing=south,part=top_right,playing=false": {
+      "model": "musicacriolla:block/bafle_gigante_top_right",
+      "y": 180
+    },
+    "facing=south,part=bottom_left,playing=false": {
+      "model": "musicacriolla:block/bafle_gigante_bottom_left",
+      "y": 180
+    },
+    "facing=south,part=bottom_right,playing=false": {
+      "model": "musicacriolla:block/bafle_gigante_bottom_right",
+      "y": 180
+    },
+    "facing=west,part=single,playing=false": {
+      "model": "musicacriolla:block/bafle_bajos",
+      "y": 270
+    },
+    "facing=west,part=top_left,playing=false": {
+      "model": "musicacriolla:block/bafle_gigante_top_left",
+      "y": 270
+    },
+    "facing=west,part=top_right,playing=false": {
+      "model": "musicacriolla:block/bafle_gigante_top_right",
+      "y": 270
+    },
+    "facing=west,part=bottom_left,playing=false": {
+      "model": "musicacriolla:block/bafle_gigante_bottom_left",
+      "y": 270
+    },
+    "facing=west,part=bottom_right,playing=false": {
+      "model": "musicacriolla:block/bafle_gigante_bottom_right",
+      "y": 270
+    },
+    "facing=north,part=single,playing=true": {
+      "model": "musicacriolla:block/bafle_bajos_playing"
+    },
+    "facing=north,part=top_left,playing=true": {
+      "model": "musicacriolla:block/bafle_gigante_top_left_playing"
+    },
+    "facing=north,part=top_right,playing=true": {
+      "model": "musicacriolla:block/bafle_gigante_top_right_playing"
+    },
+    "facing=north,part=bottom_left,playing=true": {
+      "model": "musicacriolla:block/bafle_gigante_bottom_left_playing"
+    },
+    "facing=north,part=bottom_right,playing=true": {
+      "model": "musicacriolla:block/bafle_gigante_bottom_right_playing"
+    },
+    "facing=east,part=single,playing=true": {
+      "model": "musicacriolla:block/bafle_bajos_playing",
+      "y": 90
+    },
+    "facing=east,part=top_left,playing=true": {
+      "model": "musicacriolla:block/bafle_gigante_top_left_playing",
+      "y": 90
+    },
+    "facing=east,part=top_right,playing=true": {
+      "model": "musicacriolla:block/bafle_gigante_top_right_playing",
+      "y": 90
+    },
+    "facing=east,part=bottom_left,playing=true": {
+      "model": "musicacriolla:block/bafle_gigante_bottom_left_playing",
+      "y": 90
+    },
+    "facing=east,part=bottom_right,playing=true": {
+      "model": "musicacriolla:block/bafle_gigante_bottom_right_playing",
+      "y": 90
+    },
+    "facing=south,part=single,playing=true": {
+      "model": "musicacriolla:block/bafle_bajos_playing",
+      "y": 180
+    },
+    "facing=south,part=top_left,playing=true": {
+      "model": "musicacriolla:block/bafle_gigante_top_left_playing",
+      "y": 180
+    },
+    "facing=south,part=top_right,playing=true": {
+      "model": "musicacriolla:block/bafle_gigante_top_right_playing",
+      "y": 180
+    },
+    "facing=south,part=bottom_left,playing=true": {
+      "model": "musicacriolla:block/bafle_gigante_bottom_left_playing",
+      "y": 180
+    },
+    "facing=south,part=bottom_right,playing=true": {
+      "model": "musicacriolla:block/bafle_gigante_bottom_right_playing",
+      "y": 180
+    },
+    "facing=west,part=single,playing=true": {
+      "model": "musicacriolla:block/bafle_bajos_playing",
+      "y": 270
+    },
+    "facing=west,part=top_left,playing=true": {
+      "model": "musicacriolla:block/bafle_gigante_top_left_playing",
+      "y": 270
+    },
+    "facing=west,part=top_right,playing=true": {
+      "model": "musicacriolla:block/bafle_gigante_top_right_playing",
+      "y": 270
+    },
+    "facing=west,part=bottom_left,playing=true": {
+      "model": "musicacriolla:block/bafle_gigante_bottom_left_playing",
+      "y": 270
+    },
+    "facing=west,part=bottom_right,playing=true": {
+      "model": "musicacriolla:block/bafle_gigante_bottom_right_playing",
+      "y": 270
+    }
+  }
+}

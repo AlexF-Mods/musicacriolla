@@ -1,6 +1,5 @@
 package io.github.alexf6.musicacriolla.client;
 
-import io.github.alexf6.musicacriolla.MusicaCriollaConfig;
 import io.github.alexf6.musicacriolla.network.PicoSoundPayload;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
 import net.minecraft.client.Minecraft;
@@ -31,7 +30,7 @@ public final class PicoSoundManager {
             if (sound == null) {
                 return;
             }
-            float volume = Math.max(1.0F, MusicaCriollaConfig.get().picoAudioRangeBlocks() / 16.0F);
+            float volume = Math.max(1.0F, payload.range() / 16.0F);
             PicoSoundInstance instance = new PicoSoundInstance(payload.pos(), sound, volume, payload.elapsedTicks());
             ACTIVE.put(payload.pos().immutable(), instance);
             Minecraft.getInstance().getSoundManager().play(instance);
