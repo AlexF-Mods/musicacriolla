@@ -17,6 +17,7 @@
 - Canciones nuevas y completas, de unos 2 minutos, en los cuatro discos que ya existían. Antes duraban 24 segundos.
 
 ### Corregido
+- Los aldeanos y animales ya no intentan atravesar las piezas del escenario ni del picó que no son cubos completos: las rodean.
 - Si una explosión o un comando quitaba el picó, el disco se perdía.
 - Quien llegaba a un picó con la canción empezada no oía nada hasta el siguiente disco. Ahora la oye por donde va, también al volver a entrar al mundo.
 - La canción podía cortarse nada más empezar si el aviso llegaba antes que el estado del picó.
