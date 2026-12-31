@@ -14,7 +14,7 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Pose;
 
 /**
- * Los aldeanos y comerciantes bailan cerca de un picó. Es solo dibujo: no cambia lo que hacen, ni gasta red ni servidor.
+ * Los aldeanos y comerciantes bailan cerca de un picó o de una banda de jugadores. Es solo dibujo: no cambia lo que hacen, ni gasta red ni servidor.
  */
 public final class Dancing {
 
@@ -30,18 +30,24 @@ public final class Dancing {
     private Dancing() {
     }
 
-    /** Calcula el paso de este fotograma. O(picós sonando), y solo para quienes bailan. */
+    /** Calcula el paso de este fotograma. O(picós y bandas sonando), y solo para quienes bailan. */
     public static void extract(LivingEntity entity, LivingEntityRenderState state, float partialTick) {
         DanceMotion.Step step = null;
-        if (PicoSoundManager.isAnyActive() && entity.getType().builtInRegistryHolder().is(DANCERS) && canDance(entity)
+        if ((PicoSoundManager.isAnyActive() || BandManager.isAnyActive()) && entity.getType().builtInRegistryHolder().is(DANCERS) && canDance(entity)
                 && MusicaCriollaConfig.get().enableDancing()) {
             float energy = 1.0F - Math.min(1.0F, state.walkAnimationSpeed / WALKING);
-            Double beats = energy > 0.0F ? PicoSoundManager.beatsNear(entity.level(), entity.blockPosition(), RANGE, partialTick) : null;
+            Double beats = energy > 0.0F ? beatsNear(entity, partialTick) : null;
             if (beats != null) {
                 step = DanceMotion.at(beats, entity.getId(), energy);
             }
         }
         state.setData(STEP, step);
+    }
+
+    /** Manda el picó; sin él, la banda de jugadores. */
+    private static Double beatsNear(LivingEntity entity, float partialTick) {
+        Double beats = PicoSoundManager.beatsNear(entity.level(), entity.blockPosition(), RANGE, partialTick);
+        return beats != null ? beats : BandManager.beatsNear(entity.level(), entity.blockPosition(), RANGE, partialTick);
     }
 
     private static boolean canDance(LivingEntity entity) {

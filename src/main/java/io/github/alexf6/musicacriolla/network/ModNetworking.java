@@ -1,9 +1,12 @@
 package io.github.alexf6.musicacriolla.network;
 
+import io.github.alexf6.musicacriolla.item.InstrumentPerformance;
 import java.util.Collection;
 import java.util.Set;
+import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
 import net.fabricmc.fabric.api.networking.v1.PlayerLookup;
+import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerPlayer;
@@ -11,7 +14,7 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.phys.Vec3;
 
 /**
- * Registro de paquetes personalizados del lado del servidor y utilidades de envío del Picó.
+ * Registro de paquetes personalizados del lado del servidor y utilidades de envío del Picó y los instrumentos.
  */
 public final class ModNetworking {
 
@@ -23,6 +26,14 @@ public final class ModNetworking {
 
     public static void initServer() {
         PayloadTypeRegistry.clientboundPlay().register(PicoSoundPayload.TYPE, PicoSoundPayload.CODEC);
+        PayloadTypeRegistry.clientboundPlay().register(BandPayload.TYPE, BandPayload.CODEC);
+        PayloadTypeRegistry.serverboundPlay().register(InstrumentNotePayload.TYPE, InstrumentNotePayload.CODEC);
+
+        InstrumentPerformance performance = InstrumentPerformance.INSTANCE;
+        ServerPlayNetworking.registerGlobalReceiver(InstrumentNotePayload.TYPE,
+                (payload, context) -> performance.receive(context.player(), payload));
+        ServerPlayConnectionEvents.DISCONNECT.register((handler, server) -> performance.forget(handler.getPlayer()));
+        ServerLifecycleEvents.SERVER_STOPPED.register(server -> performance.clear());
     }
 
     /** Pone la canción a quien no la esté oyendo ya: {@code listeners} se actualiza con quienes la oyen. */

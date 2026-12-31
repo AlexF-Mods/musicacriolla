@@ -15,14 +15,18 @@ public enum InstrumentKind {
     GUACHARACA("guacharaca", false, "corto", "largo"),
     MARACAS("maracas", false, "suave", "fuerte");
 
+    private static final String[] NOTE_NAMES = {"do", "re", "mi", "fa", "sol", "la", "si"};
+
     private final String id;
     private final boolean melodic;
+    private final List<String> samples;
     private final List<SoundEvent> sounds;
 
     /** @param samples muestras de grave a aguda; en los de percusión, un golpe por zona de la vista de abajo arriba */
     InstrumentKind(String id, boolean melodic, String... samples) {
         this.id = id;
         this.melodic = melodic;
+        this.samples = List.of(samples);
         this.sounds = Stream.of(samples).map(sample -> ModSounds.register("instrument." + id + "." + sample)).toList();
     }
 
@@ -37,6 +41,11 @@ public enum InstrumentKind {
     /** Cuántas notas o golpes distintos tiene. */
     public int notes() {
         return melodic ? NoteMath.MELODIC_NOTES : sounds.size();
+    }
+
+    /** Nombre de la nota, sin octava, o del golpe. Sirve para las claves de traducción. */
+    public String noteId(int note) {
+        return melodic ? NOTE_NAMES[note % NOTE_NAMES.length] : samples.get(note);
     }
 
     public SoundEvent sound(int note) {

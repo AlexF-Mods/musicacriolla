@@ -1,0 +1,25 @@
+{
+  "parent": "musicacriolla:instrument",
+  "display": {
+    "icon": {
+      "id": "musicacriolla:maracas"
+    },
+    "title": {
+      "translate": "advancements.musicacriolla.band.title"
+    },
+    "description": {
+      "translate": "advancements.musicacriolla.band.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "played": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "played"
+    ]
+  ]
+}

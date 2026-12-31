@@ -20,9 +20,13 @@ Fabric, Minecraft 26.3, Java 25. El picó costeño, discos de música de la cost
   - **Cabeza móvil (`cabeza_movil`)**: su haz se mueve si suena un picó a 48 bloques o menos, o con redstone. Un tinte le cambia el color.
   - **Consola de DJ (`consola_dj`)**: decorativa.
 - **Discos**: cumbia, vallenato, porro, champeta, mapalé, salsa y rap con acordeón. Siete canciones originales de unos 2 minutos. También sirven en el tocadiscos.
-- **Instrumentos**: `acordeon`, `gaita`, `caja_vallenata`, `guacharaca` y `maracas`. Clic derecho toca una nota; si se mantiene, se repite.
-  - **Acordeón y gaita**: 15 notas, dos octavas de Do mayor. Mira arriba para las agudas y abajo para las graves. Las canciones de los discos están en el mismo tono, así que se puede tocar encima sin desafinar.
-  - **Caja, guacharaca y maracas**: el golpe cambia según hacia dónde mires: tres en la caja y dos en las otras.
+- **Instrumentos**: `acordeon`, `gaita`, `caja_vallenata`, `guacharaca` y `maracas`. Clic derecho abre un teclado en la parte baja de la pantalla; se toca con las teclas o con el ratón y los demás lo oyen al instante. Agachado, cada clic derecho toca una nota según hacia dónde mires y, si se mantiene, se repite.
+  - **Acordeón y gaita**: 15 notas, dos octavas de Do mayor. `A S D F G H J` son las graves y `Q W E R T Y U I`, las agudas: la misma columna es la misma nota. Agachado, mira arriba para las agudas y abajo para las graves. Las canciones de los discos están en el mismo tono, así que se puede tocar encima sin desafinar.
+  - **Caja, guacharaca y maracas**: `A`, `S` y `D` son los golpes: tres en la caja y dos en las otras.
+  - **Aprender**: el acordeón y la gaita traen una melodía original cada uno. *Escuchar* la toca solo para ti; *Aprender* ilumina la tecla que sigue y espera si te equivocas.
+  - **En banda**: si dos o más jugadores tocan instrumentos distintos a 12 bloques o menos, los aldeanos cercanos bailan y todos los jugadores a 16 bloques reciben Suerte mientras dure.
+
+Las teclas van por su posición en el teclado, no por la letra, así que sirven con cualquier distribución. El servidor comprueba cada nota y admite como mucho 20 por segundo por jugador.
 
 ## Recetas
 
@@ -78,6 +82,7 @@ La tarima completa lleva además el picó, 40 bafles de bajos, 17 de medios y 6 
 | `picoMaxModules` | `64` | 0–256 | Cuántos bafles y luces puede tener un picó. La tarima completa usa 63 |
 | `enableStageBlueprint` | `true` | | Permite usar el plano de tarima |
 | `enableDancing` | `true` | | Ver bailar a los aldeanos. Cada jugador lo decide en su propio juego |
+| `enableBandBonus` | `true` | | Suerte y baile cuando varios jugadores tocan juntos. Lo decide el servidor |
 
 ## Viene de `puebloyparamo`
 
@@ -93,4 +98,4 @@ Este contenido estaba en `puebloyparamo` 1.x. Los mundos guardados con los ids v
 
 CC0-1.0.
 
-Las canciones son composiciones originales de este repositorio, interpretadas con IA (Stable Audio 3 Small Music). Los sonidos de los instrumentos también se generaron con IA (Stable Audio 3 Small SFX).
+Las canciones y las melodías para aprender son composiciones originales de este repositorio; las canciones están interpretadas con IA (Stable Audio 3 Small Music). Los sonidos de los instrumentos también se generaron con IA (Stable Audio 3 Small SFX).

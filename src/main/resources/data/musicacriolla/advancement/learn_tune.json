@@ -1,0 +1,25 @@
+{
+  "parent": "musicacriolla:instrument",
+  "display": {
+    "icon": {
+      "id": "musicacriolla:gaita"
+    },
+    "title": {
+      "translate": "advancements.musicacriolla.learn_tune.title"
+    },
+    "description": {
+      "translate": "advancements.musicacriolla.learn_tune.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "played": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "played"
+    ]
+  ]
+}

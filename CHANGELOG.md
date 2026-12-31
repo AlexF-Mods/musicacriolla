@@ -3,6 +3,9 @@
 ## [1.0.0] - Sin publicar
 
 ### Añadido
+- Teclado para tocar los instrumentos con las teclas o el ratón, con una melodía para aprender en el acordeón y otra en la gaita.
+- Tocar en banda: dos o más jugadores con instrumentos distintos hacen bailar a los aldeanos y dan Suerte. Opción `enableBandBonus`.
+- Logros por aprender una melodía y por tocar en banda.
 - Los aldeanos y comerciantes bailan al ritmo del picó.
 - Discos de porro, champeta y mapalé.
 - Cinco instrumentos que se tocan: acordeón, gaita, caja vallenata, guacharaca y maracas.
@@ -13,6 +16,7 @@
 - Alias de los ids antiguos y copia de la configuración antigua: los mundos existentes no pierden nada.
 
 ### Cambiado
+- Clic derecho con un instrumento abre el teclado. Para tocar según hacia dónde mires, como antes, agáchate.
 - El picó se rediseñó: gabinete pintado a mano, parlante redondo y tornamesa encima. Ahora ocupa el bloque entero.
 - El alcance del sonido lo decide el servidor.
 - Canciones nuevas y completas, de unos 2 minutos, en los cuatro discos que ya existían. Antes duraban 24 segundos.
