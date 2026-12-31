@@ -1,6 +1,6 @@
 # Música Criolla (`musicacriolla`)
 
-Fabric, Minecraft 26.3, Java 25. El picó costeño, discos de música de la costa e instrumentos que se tocan. Hay que tenerlo en cliente y servidor.
+Fabric, Minecraft 26.3, Java 25. El picó costeño, discos de música colombiana e instrumentos que se tocan. Hay que tenerlo en cliente y servidor.
 
 - **Picó (`pico`)**: reproduce a largo alcance los discos del mod y los de vanilla. Clic derecho con un disco para ponerlo y otra vez para sacarlo. Mientras suena da Suerte a los jugadores cercanos. Quien llega con la canción empezada la oye por donde va.
 - **Baile**: los aldeanos y los comerciantes de `comerciocriollo` que estén quietos a 12 bloques o menos de un picó sonando bailan al ritmo de la canción. Un datapack puede añadir más en la etiqueta de entidades `musicacriolla:dancers`.
@@ -19,7 +19,7 @@ Fabric, Minecraft 26.3, Java 25. El picó costeño, discos de música de la cost
   - **Pantalla LED (`pantalla_led`)** y **pendón (`pendon`)**: los contiguos se unen en una sola imagen. El letrero se cambia con una etiqueta con nombre.
   - **Cabeza móvil (`cabeza_movil`)**: su haz se mueve si suena un picó a 48 bloques o menos, o con redstone. Un tinte le cambia el color.
   - **Consola de DJ (`consola_dj`)**: decorativa.
-- **Discos**: cumbia, vallenato, porro, champeta, mapalé, salsa y rap con acordeón. Siete canciones originales de unos 2 minutos. También sirven en el tocadiscos.
+- **Discos**: cumbia, vallenato, porro, champeta, mapalé, salsa, rap con acordeón, joropo, bambuco y currulao. Diez canciones originales de unos 2 minutos. También sirven en el tocadiscos.
 - **Instrumentos**: `acordeon`, `gaita`, `caja_vallenata`, `guacharaca` y `maracas`. Clic derecho abre un teclado en la parte baja de la pantalla; se toca con las teclas o con el ratón y los demás lo oyen al instante. Agachado, cada clic derecho toca una nota según hacia dónde mires y, si se mantiene, se repite.
   - **Acordeón y gaita**: 15 notas, dos octavas de Do mayor. `A S D F G H J` son las graves y `Q W E R T Y U I`, las agudas: la misma columna es la misma nota. Agachado, mira arriba para las agudas y abajo para las graves. Las canciones de los discos están en el mismo tono, así que se puede tocar encima sin desafinar.
   - **Caja, guacharaca y maracas**: `A`, `S` y `D` son los golpes: tres en la caja y dos en las otras.
@@ -41,6 +41,9 @@ Los discos se hacen con 4 pedernales alrededor de un material:
 | Mapalé | cuero |
 | Salsa | polvo de blaze |
 | Rap | fragmento de amatista |
+| Joropo | cuerda |
+| Bambuco | bambú |
+| Currulao | alga |
 
 | Pieza | Ingredientes |
 |---|---|

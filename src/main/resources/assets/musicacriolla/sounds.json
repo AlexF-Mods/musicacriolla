@@ -39,6 +39,30 @@
       }
     ]
   },
+  "music_disc.joropo": {
+    "sounds": [
+      {
+        "name": "musicacriolla:music_disc/joropo",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.bambuco": {
+    "sounds": [
+      {
+        "name": "musicacriolla:music_disc/bambuco",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.currulao": {
+    "sounds": [
+      {
+        "name": "musicacriolla:music_disc/currulao",
+        "stream": true
+      }
+    ]
+  },
   "music_disc.salsa": {
     "sounds": [
       {

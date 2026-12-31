@@ -22,6 +22,9 @@ public final class ModSounds {
     public static final SoundEvent MUSIC_PORRO = register("music_disc.porro");
     public static final SoundEvent MUSIC_CHAMPETA = register("music_disc.champeta");
     public static final SoundEvent MUSIC_MAPALE = register("music_disc.mapale");
+    public static final SoundEvent MUSIC_JOROPO = register("music_disc.joropo");
+    public static final SoundEvent MUSIC_BAMBUCO = register("music_disc.bambuco");
+    public static final SoundEvent MUSIC_CURRULAO = register("music_disc.currulao");
 
     public static final ResourceKey<JukeboxSong> SONG_CUMBIA = songKey("cumbia");
     public static final ResourceKey<JukeboxSong> SONG_VALLENATO = songKey("vallenato");
@@ -30,6 +33,9 @@ public final class ModSounds {
     public static final ResourceKey<JukeboxSong> SONG_PORRO = songKey("porro");
     public static final ResourceKey<JukeboxSong> SONG_CHAMPETA = songKey("champeta");
     public static final ResourceKey<JukeboxSong> SONG_MAPALE = songKey("mapale");
+    public static final ResourceKey<JukeboxSong> SONG_JOROPO = songKey("joropo");
+    public static final ResourceKey<JukeboxSong> SONG_BAMBUCO = songKey("bambuco");
+    public static final ResourceKey<JukeboxSong> SONG_CURRULAO = songKey("currulao");
 
     public static SoundEvent register(String path) {
         Identifier id = MusicaCriollaMod.id(path);

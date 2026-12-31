@@ -1,0 +1,8 @@
+{
+  "comparator_output": 8,
+  "description": {
+    "translate": "jukebox_song.musicacriolla.joropo"
+  },
+  "length_in_seconds": 116.85,
+  "sound_event": "musicacriolla:music_disc.joropo"
+}

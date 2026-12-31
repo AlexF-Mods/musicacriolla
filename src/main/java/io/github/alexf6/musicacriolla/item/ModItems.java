@@ -62,6 +62,9 @@ public final class ModItems {
     public static final Item DISCO_PORRO = registerMusicDisc("disco_porro", ModSounds.SONG_PORRO);
     public static final Item DISCO_CHAMPETA = registerMusicDisc("disco_champeta", ModSounds.SONG_CHAMPETA);
     public static final Item DISCO_MAPALE = registerMusicDisc("disco_mapale", ModSounds.SONG_MAPALE);
+    public static final Item DISCO_JOROPO = registerMusicDisc("disco_joropo", ModSounds.SONG_JOROPO);
+    public static final Item DISCO_BAMBUCO = registerMusicDisc("disco_bambuco", ModSounds.SONG_BAMBUCO);
+    public static final Item DISCO_CURRULAO = registerMusicDisc("disco_currulao", ModSounds.SONG_CURRULAO);
 
     static {
         ALL_ITEMS.add(PLANO_TARIMA);

@@ -1,0 +1,8 @@
+{
+  "comparator_output": 7,
+  "description": {
+    "translate": "jukebox_song.musicacriolla.bambuco"
+  },
+  "length_in_seconds": 117.55,
+  "sound_event": "musicacriolla:music_disc.bambuco"
+}

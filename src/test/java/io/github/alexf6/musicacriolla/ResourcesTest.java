@@ -1,11 +1,13 @@
 package io.github.alexf6.musicacriolla;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
+import io.github.alexf6.musicacriolla.logic.SongTempo;
 import java.io.IOException;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
@@ -101,6 +103,7 @@ class ResourcesTest {
             assertEquals(oggSeconds(ASSETS.resolve("sounds/music_disc/" + name + ".ogg")),
                     song.get("length_in_seconds").getAsDouble(), 0.1, name);
             assertTrue(Files.exists(ASSETS.resolve("items/disco_" + name + ".json")), name);
+            assertNotEquals(SongTempo.of("otra"), SongTempo.of(ID + ":music_disc." + name), "sin pulso de baile: " + name);
         }
     }
 

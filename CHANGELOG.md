@@ -8,6 +8,7 @@
 - Logros por aprender una melodía y por tocar en banda.
 - Los aldeanos y comerciantes bailan al ritmo del picó.
 - Discos de porro, champeta y mapalé.
+- Discos de joropo, bambuco y currulao: el llano, los Andes y el Pacífico.
 - Cinco instrumentos que se tocan: acordeón, gaita, caja vallenata, guacharaca y maracas.
 - Siete logros.
 - Escenario completo: plano que arma y desarma la tarima, y sus piezas (tarima, cercha, arco, lona, pantalla LED, pendón, cabeza móvil y consola de DJ).

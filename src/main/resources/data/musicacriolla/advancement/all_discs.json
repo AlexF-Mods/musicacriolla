@@ -63,6 +63,36 @@
         ]
       }
     },
+    "disco_joropo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "musicacriolla:disco_joropo"
+          }
+        ]
+      }
+    },
+    "disco_bambuco": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "musicacriolla:disco_bambuco"
+          }
+        ]
+      }
+    },
+    "disco_currulao": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "musicacriolla:disco_currulao"
+          }
+        ]
+      }
+    },
     "disco_salsa": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
@@ -99,6 +129,15 @@
     ],
     [
       "disco_mapale"
+    ],
+    [
+      "disco_joropo"
+    ],
+    [
+      "disco_bambuco"
+    ],
+    [
+      "disco_currulao"
     ],
     [
       "disco_salsa"

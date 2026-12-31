@@ -5,7 +5,8 @@ import java.util.Map;
 /**
  * Pulso de baile de una canción, medido sobre la grabación. Sin tipos de Minecraft.
  *
- * @param beatsPerMinute pulsos de baile por minuto; en la salsa, la mitad del tempo, que es como se baila
+ * @param beatsPerMinute pulsos de baile por minuto; en la salsa, la mitad del tempo, que es como se
+ *                       baila; en joropo, bambuco y currulao, la negra con puntillo del 6/8
  * @param firstBeat      segundo en que cae el primer pulso
  */
 public record SongTempo(double beatsPerMinute, double firstBeat) {
@@ -23,7 +24,10 @@ public record SongTempo(double beatsPerMinute, double firstBeat) {
             "musicacriolla:music_disc.champeta", new SongTempo(104.01, 0.572),
             "musicacriolla:music_disc.mapale", new SongTempo(141.04, 0.284),
             "musicacriolla:music_disc.salsa", new SongTempo(91.98, 0.279),
-            "musicacriolla:music_disc.rap_local", new SongTempo(91.96, 0.352));
+            "musicacriolla:music_disc.rap_local", new SongTempo(91.96, 0.352),
+            "musicacriolla:music_disc.joropo", new SongTempo(124.0, 0.0),
+            "musicacriolla:music_disc.bambuco", new SongTempo(96.0, 0.0),
+            "musicacriolla:music_disc.currulao", new SongTempo(112.0, 0.0));
 
     /** @param soundId id completo del sonido, como {@code musicacriolla:music_disc.cumbia} */
     public static SongTempo of(String soundId) {
