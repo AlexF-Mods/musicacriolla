@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "musicacriolla:arco_cercha",
+    "musicacriolla:bafle_bajos",
+    "musicacriolla:bafle_medios",
+    "musicacriolla:cabeza_movil",
+    "musicacriolla:cercha",
+    "musicacriolla:consola_dj",
+    "musicacriolla:lona_tarima",
+    "musicacriolla:luces_pico",
+    "musicacriolla:pantalla_led",
+    "musicacriolla:pendon",
+    "musicacriolla:pico",
+    "musicacriolla:tarima"
+  ]
+}
